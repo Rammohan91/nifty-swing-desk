@@ -1,20 +1,20 @@
 {
- "run_at": "2026-12-02T17:47:51+05:30",
+ "run_at": "2026-12-03T19:47:23+05:30",
  "mode": "shortlist",
  "shortlist": 32,
  "refreshed": [
-  "TRENT",
-  "IGIL",
-  "LALPATHLAB",
-  "WELSPUNLIV",
-  "HDFCBANK",
-  "ABCAPITAL",
-  "ATHERENERG",
-  "JSWCEMENT",
-  "OBEROIRLTY",
-  "ASAHIINDIA"
+  "UNOMINDA",
+  "AUROPHARMA",
+  "PHOENIXLTD",
+  "DLF",
+  "APOLLOHOSP",
+  "ETERNAL",
+  "ANGELONE",
+  "INDIGO",
+  "BLUESTARCO",
+  "MCX"
  ],
  "up_to_date": 22,
  "failed": [],
- "calendar_symbols": 21
+ "calendar_symbols": 22
 }
