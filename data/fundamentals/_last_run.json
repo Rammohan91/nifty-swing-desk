@@ -1,20 +1,16 @@
 {
- "run_at": "2026-12-03T19:47:23+05:30",
+ "run_at": "2026-12-03T21:18:26+05:30",
  "mode": "shortlist",
  "shortlist": 32,
  "refreshed": [
-  "UNOMINDA",
-  "AUROPHARMA",
-  "PHOENIXLTD",
-  "DLF",
-  "APOLLOHOSP",
-  "ETERNAL",
-  "ANGELONE",
-  "INDIGO",
-  "BLUESTARCO",
-  "MCX"
+  "MARICO",
+  "ITCHOTELS",
+  "FORCEMOT",
+  "LTTS",
+  "GAIL",
+  "ADANIPORTS"
  ],
- "up_to_date": 22,
+ "up_to_date": 26,
  "failed": [],
- "calendar_symbols": 22
+ "calendar_symbols": 23
 }
