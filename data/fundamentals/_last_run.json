@@ -1,9 +1,20 @@
 {
- "run_at": "2026-12-03T21:51:20+05:30",
+ "run_at": "2026-12-04T19:46:19+05:30",
  "mode": "shortlist",
- "shortlist": 32,
- "refreshed": [],
- "up_to_date": 32,
+ "shortlist": 33,
+ "refreshed": [
+  "GROWW",
+  "INOXINDIA",
+  "FLUOROCHEM",
+  "STARHEALTH",
+  "LICHSGFIN",
+  "RKFORGE",
+  "BAJAJHLDNG",
+  "AXISBANK",
+  "BANKINDIA",
+  "BANKBARODA"
+ ],
+ "up_to_date": 23,
  "failed": [],
- "calendar_symbols": 23
+ "calendar_symbols": 21
 }
