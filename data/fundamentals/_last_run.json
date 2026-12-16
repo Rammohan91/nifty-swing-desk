@@ -1,27 +1,20 @@
 {
- "run_at": "2026-12-15T19:46:41+05:30",
+ "run_at": "2026-12-16T19:46:45+05:30",
  "mode": "shortlist",
- "shortlist": 33,
+ "shortlist": 32,
  "refreshed": [
-  "STARHEALTH",
-  "GLENMARK",
-  "SUNPHARMA",
-  "LALPATHLAB",
-  "INDIGO",
-  "SANSERA",
-  "HAL",
-  "LT",
-  "ANANDRATHI",
-  "LGEINDIA",
-  "TECHM",
-  "BIOCON",
-  "POONAWALLA",
-  "LTTS",
-  "PRIVISCL",
-  "COROMANDEL",
-  "TRIDENT"
+  "DATAPATTNS",
+  "PVRINOX",
+  "BHEL",
+  "CRAFTSMAN",
+  "MINDACORP",
+  "KOTAKBANK",
+  "ETERNAL",
+  "ACE",
+  "ACUTAAS",
+  "ASAHIINDIA"
  ],
- "up_to_date": 16,
+ "up_to_date": 22,
  "failed": [],
- "calendar_symbols": 21
+ "calendar_symbols": 25
 }
