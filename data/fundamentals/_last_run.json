@@ -1,20 +1,19 @@
 {
- "run_at": "2026-12-16T19:46:45+05:30",
+ "run_at": "2026-12-17T19:46:19+05:30",
  "mode": "shortlist",
- "shortlist": 32,
+ "shortlist": 33,
  "refreshed": [
-  "DATAPATTNS",
-  "PVRINOX",
-  "BHEL",
-  "CRAFTSMAN",
-  "MINDACORP",
-  "KOTAKBANK",
-  "ETERNAL",
-  "ACE",
-  "ACUTAAS",
-  "ASAHIINDIA"
+  "ATHERENERG",
+  "SONACOMS",
+  "360ONE",
+  "PHOENIXLTD",
+  "CPPLUS",
+  "PRESTIGE",
+  "JYOTICNC",
+  "NYKAA",
+  "LUPIN"
  ],
- "up_to_date": 22,
+ "up_to_date": 24,
  "failed": [],
- "calendar_symbols": 25
+ "calendar_symbols": 26
 }
