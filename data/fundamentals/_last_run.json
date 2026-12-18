@@ -1,26 +1,20 @@
 {
- "run_at": "2026-12-17T23:49:16+05:30",
+ "run_at": "2026-12-18T19:46:45+05:30",
  "mode": "shortlist",
- "shortlist": 33,
+ "shortlist": 35,
  "refreshed": [
-  "MOTILALOFS",
-  "MANKIND",
-  "CYIENT",
-  "WELSPUNLIV",
-  "INDHOTEL",
-  "FORCEMOT",
-  "HDFCBANK",
-  "ITCHOTELS",
-  "COHANCE",
-  "DLF",
-  "LAURUSLABS",
-  "NAVINFLUOR",
-  "ANGELONE",
-  "BSE",
-  "BBOX",
-  "MCX"
+  "AETHER",
+  "GROWW",
+  "URBANCO",
+  "GRAPHITE",
+  "ASTERDM",
+  "PPLPHARMA",
+  "DOMS",
+  "BANKBARODA",
+  "BOSCHLTD",
+  "DIVISLAB"
  ],
- "up_to_date": 17,
+ "up_to_date": 25,
  "failed": [],
- "calendar_symbols": 27
+ "calendar_symbols": 28
 }
