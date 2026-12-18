@@ -1,20 +1,17 @@
 {
- "run_at": "2026-12-18T19:46:45+05:30",
+ "run_at": "2026-12-18T23:33:41+05:30",
  "mode": "shortlist",
  "shortlist": 35,
  "refreshed": [
-  "AETHER",
-  "GROWW",
-  "URBANCO",
-  "GRAPHITE",
-  "ASTERDM",
-  "PPLPHARMA",
-  "DOMS",
-  "BANKBARODA",
-  "BOSCHLTD",
-  "DIVISLAB"
+  "GLENMARK",
+  "SUNPHARMA",
+  "POONAWALLA",
+  "STARHEALTH",
+  "SANSERA",
+  "BIOCON",
+  "LTTS"
  ],
- "up_to_date": 25,
+ "up_to_date": 28,
  "failed": [],
- "calendar_symbols": 28
+ "calendar_symbols": 29
 }

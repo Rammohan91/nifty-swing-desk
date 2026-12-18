@@ -1,10 +1,8 @@
 {
- "run_at": "2026-12-18T19:46:34+05:30",
+ "run_at": "2026-12-18T23:33:30+05:30",
  "today": "2026-12-18",
  "today_status": "traded",
  "constituents": true,
  "fiidii": true,
- "fetched": {
-  "2026-12-18": "traded"
- }
+ "fetched": {}
 }
