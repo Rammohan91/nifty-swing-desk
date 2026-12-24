@@ -1,15 +1,18 @@
 {
- "run_at": "2026-12-23T19:46:48+05:30",
+ "run_at": "2026-12-24T19:46:49+05:30",
  "mode": "shortlist",
- "shortlist": 30,
+ "shortlist": 31,
  "refreshed": [
-  "GROWW",
-  "AUROPHARMA",
-  "MEDANTA",
-  "COHANCE",
-  "BELRISE"
+  "ACUTAAS",
+  "ENGINERSIN",
+  "MOTILALOFS",
+  "SANSERA",
+  "COROMANDEL",
+  "CRAFTSMAN",
+  "FLUOROCHEM",
+  "HDFCBANK"
  ],
- "up_to_date": 25,
+ "up_to_date": 23,
  "failed": [],
- "calendar_symbols": 51
+ "calendar_symbols": 58
 }
