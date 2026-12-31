@@ -1,24 +1,16 @@
 {
- "run_at": "2026-12-30T19:46:46+05:30",
+ "run_at": "2026-12-31T19:46:51+05:30",
  "mode": "shortlist",
- "shortlist": 34,
+ "shortlist": 31,
  "refreshed": [
-  "GROWW",
-  "SANSERA",
-  "POONAWALLA",
-  "BIOCON",
-  "AUROPHARMA",
-  "JYOTICNC",
-  "MANKIND",
-  "MEDANTA",
-  "PWL",
-  "ETERNAL",
-  "NEULANDLAB",
-  "MCX",
-  "ASTERDM",
-  "ABB"
+  "EICHERMOT",
+  "EIHOTEL",
+  "DATAPATTNS",
+  "INDUSINDBK",
+  "JAINREC",
+  "MINDACORP"
  ],
- "up_to_date": 20,
+ "up_to_date": 25,
  "failed": [],
- "calendar_symbols": 94
+ "calendar_symbols": 101
 }
