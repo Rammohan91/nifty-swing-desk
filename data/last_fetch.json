@@ -1,10 +1,10 @@
 {
- "run_at": "2027-01-01T19:46:35+05:30",
- "today": "2027-01-01",
- "today_status": "traded",
+ "run_at": "2027-01-02T02:17:41+05:30",
+ "today": "2027-01-02",
+ "today_status": "pending",
  "constituents": true,
- "fiidii": true,
+ "fiidii": false,
  "fetched": {
-  "2027-01-01": "traded"
+  "2027-01-02": "pending"
  }
 }
