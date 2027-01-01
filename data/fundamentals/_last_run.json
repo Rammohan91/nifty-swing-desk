@@ -1,16 +1,33 @@
 {
- "run_at": "2026-12-31T19:46:51+05:30",
+ "run_at": "2027-01-01T19:46:49+05:30",
  "mode": "shortlist",
- "shortlist": 31,
+ "shortlist": 30,
  "refreshed": [
-  "EICHERMOT",
-  "EIHOTEL",
-  "DATAPATTNS",
-  "INDUSINDBK",
-  "JAINREC",
-  "MINDACORP"
+  "DIVISLAB",
+  "GLENMARK",
+  "AETHER",
+  "FORCEMOT",
+  "URBANCO",
+  "RKFORGE",
+  "360ONE",
+  "BEML",
+  "AXISBANK",
+  "ANANDRATHI",
+  "CYIENT",
+  "CRAFTSMAN",
+  "LAURUSLABS",
+  "LTTS",
+  "COHANCE",
+  "ACUTAAS",
+  "BBOX",
+  "M&M",
+  "SONACOMS",
+  "STARHEALTH",
+  "AEGISLOG",
+  "ANTHEM",
+  "APOLLOHOSP"
  ],
- "up_to_date": 25,
+ "up_to_date": 7,
  "failed": [],
- "calendar_symbols": 101
+ "calendar_symbols": 106
 }
